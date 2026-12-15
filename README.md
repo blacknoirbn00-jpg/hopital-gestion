@@ -1,7 +1,6 @@
 # Foyer Saint Camille — Gestion hospitalière
 
-Groupe : 
-            Nom et Prenom: Francois Jocelyn, Claude Jean Berthelot, Merveus Nashmy,Denis Bryan,Petit-vil Hansley,Valcourt Ritchedson
+Nom et Prenom: Francois Jocelyn, Claude Jean Berthelot, Merveus Nashmy,Denis Bryan,Petit-vil Hansley,Valcourt Ritchedson
 
 Projet ReactJS : site institutionnel public + espace privé de gestion
 hospitalière connecté à l'API REST (`api-gestion-hopital`) et à la base
